@@ -1,0 +1,590 @@
+products,size,freq,support,items
+Bag of Organic Bananas + Organic Hass Avocado,2,62341,0.01939,13176|47209
+Bag of Organic Bananas + Organic Strawberries,2,61628,0.01917,13176|21137
+Organic Strawberries + Banana,2,56156,0.01747,21137|24852
+Banana + Organic Avocado,2,53395,0.01661,24852|47766
+Organic Baby Spinach + Banana,2,51395,0.01599,21903|24852
+Bag of Organic Bananas + Organic Baby Spinach,2,50372,0.01567,13176|21903
+Strawberries + Banana,2,41232,0.01283,16797|24852
+Banana + Large Lemon,2,40880,0.01272,24852|47626
+Organic Strawberries + Organic Hass Avocado,2,40794,0.01269,21137|47209
+Bag of Organic Bananas + Organic Raspberries,2,40503,0.0126,13176|27966
+Organic Strawberries + Organic Baby Spinach,2,38134,0.01186,21137|21903
+Organic Baby Spinach + Organic Hass Avocado,2,34901,0.01086,21903|47209
+Banana + Organic Fuji Apple,2,33943,0.01056,24852|28204
+Organic Strawberries + Organic Raspberries,2,33863,0.01053,21137|27966
+Banana + Cucumber Kirby,2,32097,0.00998,24852|49683
+Banana + Limes,2,31772,0.00988,24852|26209
+Banana + Organic Whole Milk,2,31641,0.00984,24852|27845
+Banana + Organic Hass Avocado,2,31222,0.00971,24852|47209
+Organic Baby Spinach + Organic Avocado,2,30889,0.00961,21903|47766
+Banana + Honeycrisp Apple,2,28408,0.00884,24852|45066
+Limes + Large Lemon,2,27403,0.00852,26209|47626
+Bag of Organic Bananas + Organic Whole Milk,2,26481,0.00824,13176|27845
+Organic Raspberries + Organic Hass Avocado,2,25793,0.00802,27966|47209
+Seedless Red Grapes + Banana,2,24594,0.00765,4920|24852
+Bag of Organic Bananas + Organic Yellow Onion,2,24574,0.00764,13176|22935
+Large Lemon + Organic Avocado,2,24417,0.0076,47626|47766
+Organic Strawberries + Organic Avocado,2,23984,0.00746,21137|47766
+Organic Strawberries + Organic Whole Milk,2,23813,0.00741,21137|27845
+Organic Strawberries + Organic Blueberries,2,23756,0.00739,21137|39275
+Apple Honeycrisp Organic + Bag of Organic Bananas,2,23696,0.00737,8277|13176
+Bag of Organic Bananas + Organic Large Extra Fancy Fuji Apple,2,23364,0.00727,13176|19057
+Banana + Organic Raspberries,2,22892,0.00712,24852|27966
+Bag of Organic Bananas + Organic Avocado,2,22891,0.00712,13176|47766
+Organic Baby Spinach + Large Lemon,2,22808,0.00709,21903|47626
+Bag of Organic Bananas + Organic Zucchini,2,22632,0.00704,13176|45007
+Organic Lemon + Bag of Organic Bananas,2,22383,0.00696,5876|13176
+Organic Yellow Onion + Organic Garlic,2,22073,0.00687,22935|24964
+Limes + Organic Avocado,2,22010,0.00685,26209|47766
+Bag of Organic Bananas + Organic Blueberries,2,21868,0.0068,13176|39275
+Bag of Organic Bananas + Organic Cucumber,2,21534,0.0067,13176|30391
+Bag of Organic Bananas + Organic Garlic,2,21318,0.00663,13176|24964
+Organic Lemon + Organic Hass Avocado,2,21246,0.00661,5876|47209
+Yellow Onions + Banana,2,21168,0.00658,4605|24852
+Organic Baby Spinach + Organic Garlic,2,20996,0.00653,21903|24964
+Bag of Organic Bananas + Limes,2,20881,0.0065,13176|26209
+Organic Baby Spinach + Limes,2,20776,0.00646,21903|26209
+Organic Baby Spinach + Organic Zucchini,2,20415,0.00635,21903|45007
+Limes + Organic Hass Avocado,2,20030,0.00623,26209|47209
+Organic Yellow Onion + Organic Hass Avocado,2,19927,0.0062,22935|47209
+Organic Baby Spinach + Organic Yellow Onion,2,19707,0.00613,21903|22935
+Bag of Organic Bananas + Large Lemon,2,19407,0.00604,13176|47626
+Banana + Organic Zucchini,2,19318,0.00601,24852|45007
+Banana + Organic Garlic,2,19107,0.00594,24852|24964
+Organic Strawberries + Limes,2,18999,0.00591,21137|26209
+Banana + Organic Blueberries,2,18982,0.0059,24852|39275
+Bag of Organic Bananas + Organic Gala Apples,2,18958,0.0059,13176|37646
+Banana + Organic Grape Tomatoes,2,18720,0.00582,24852|40706
+Banana + Original Hummus,2,18210,0.00566,24852|30489
+Organic Baby Spinach + Organic Raspberries,2,18044,0.00561,21903|27966
+Organic Garlic + Organic Hass Avocado,2,17697,0.0055,24964|47209
+Bag of Organic Bananas + Strawberries,2,17611,0.00548,13176|16797
+Limes + Organic Cilantro,2,17565,0.00546,26209|31717
+Organic Cucumber + Organic Hass Avocado,2,17456,0.00543,30391|47209
+Apple Honeycrisp Organic + Banana,2,17432,0.00542,8277|24852
+Banana + Organic Gala Apples,2,16975,0.00528,24852|37646
+Organic Baby Spinach + Organic Whole Milk,2,16944,0.00527,21903|27845
+Banana + Organic Baby Carrots,2,16754,0.00521,24852|42265
+Organic Yellow Onion + Banana,2,16695,0.00519,22935|24852
+Organic Strawberries + Organic Yellow Onion,2,16651,0.00518,21137|22935
+Bag of Organic Bananas + Organic Grape Tomatoes,2,16650,0.00518,13176|40706
+Organic Strawberries + Organic Cucumber,2,16555,0.00515,21137|30391
+Organic Zucchini + Organic Hass Avocado,2,16464,0.00512,45007|47209
+Organic Strawberries + Large Lemon,2,16305,0.00507,21137|47626
+Blueberries + Banana,2,16286,0.00507,9076|24852
+Organic Garlic + Limes,2,15946,0.00496,24964|26209
+Organic Baby Spinach + Organic Grape Tomatoes,2,15925,0.00495,21903|40706
+Apple Honeycrisp Organic + Organic Strawberries,2,15870,0.00494,8277|21137
+Organic Baby Spinach + Organic Cucumber,2,15813,0.00492,21903|30391
+Organic Baby Spinach + Cucumber Kirby,2,15796,0.00491,21903|49683
+Banana + Sparkling Water Grapefruit,2,15789,0.00491,24852|44632
+Bag of Organic Bananas + Organic Baby Carrots,2,15713,0.00489,13176|42265
+Organic Strawberries + Organic Garlic,2,15627,0.00486,21137|24964
+Organic Strawberries + Organic Grape Tomatoes,2,15573,0.00484,21137|40706
+Organic Avocado + Cucumber Kirby,2,15570,0.00484,47766|49683
+Apple Honeycrisp Organic + Organic Hass Avocado,2,15519,0.00483,8277|47209
+Bag of Organic Bananas + Organic Small Bunch Celery,2,15507,0.00482,13176|44359
+Banana + Half & Half,2,15497,0.00482,24852|27086
+Banana + Michigan Organic Kale,2,15438,0.0048,24852|28985
+Carrots + Banana,2,15421,0.0048,17794|24852
+Organic Strawberries + Organic Zucchini,2,15320,0.00477,21137|45007
+Organic Garlic + Large Lemon,2,15318,0.00476,24964|47626
+Banana + Red Vine Tomato,2,15279,0.00475,24852|34969
+Organic Baby Arugula + Banana,2,15229,0.00474,21616|24852
+Organic Lemon + Organic Strawberries,2,15152,0.00471,5876|21137
+100% Whole Wheat Bread + Banana,2,15118,0.0047,5077|24852
+Organic Large Extra Fancy Fuji Apple + Organic Strawberries,2,15113,0.0047,19057|21137
+Bag of Organic Bananas + Organic Strawberries + Organic Hass Avocado,3,15066,0.00469,13176|21137|47209
+Bag of Organic Bananas + Organic Tomato Cluster,2,15060,0.00468,13176|41950
+Organic Hass Avocado + Large Lemon,2,15005,0.00467,47209|47626
+Red Peppers + Banana,2,14985,0.00466,24184|24852
+Banana + Asparagus,2,14945,0.00465,24852|46979
+Bag of Organic Bananas + Organic D'Anjou Pears,2,14905,0.00464,13176|22825
+Organic Whole Milk + Organic Hass Avocado,2,14788,0.0046,27845|47209
+Banana + Organic Blackberries,2,14688,0.00457,24852|26604
+Banana + Organic Peeled Whole Baby Carrots,2,14591,0.00454,24852|43961
+Organic Whole String Cheese + Banana,2,14503,0.00451,22035|24852
+Small Hass Avocado + Banana,2,14464,0.0045,5450|24852
+Large Lemon + Cucumber Kirby,2,14457,0.0045,47626|49683
+Bag of Organic Bananas + Organic Whole String Cheese,2,14408,0.00448,13176|22035
+Bag of Organic Bananas + Organic Kiwi,2,14404,0.00448,13176|39928
+Banana + Boneless Skinless Chicken Breasts,2,14397,0.00448,24852|25890
+Bag of Organic Bananas + Organic Granny Smith Apple,2,14339,0.00446,13176|39877
+Bag of Organic Bananas + Fresh Cauliflower,2,14300,0.00445,13176|27104
+Banana + Fresh Cauliflower,2,14289,0.00444,24852|27104
+Organic Navel Orange + Bag of Organic Bananas,2,14019,0.00436,8174|13176
+Organic Baby Spinach + Michigan Organic Kale,2,13979,0.00435,21903|28985
+Seedless Red Grapes + Organic Strawberries,2,13935,0.00433,4920|21137
+Organic Lemon + Organic Baby Spinach,2,13894,0.00432,5876|21903
+Bag of Organic Bananas + Organic Cilantro,2,13856,0.00431,13176|31717
+Broccoli Crown + Banana,2,13842,0.00431,8424|24852
+Strawberries + Organic Baby Spinach,2,13751,0.00428,16797|21903
+Bag of Organic Bananas + Organic Half & Half,2,13723,0.00427,13176|49235
+Bag of Organic Bananas + Organic Unsweetened Almond Milk,2,13722,0.00427,13176|35951
+Banana + Bartlett Pears,2,13682,0.00426,24852|41787
+Seedless Red Grapes + Bag of Organic Bananas,2,13658,0.00425,4920|13176
+Organic Garlic + Organic Avocado,2,13649,0.00425,24964|47766
+Organic Baby Spinach + Organic Blueberries,2,13573,0.00422,21903|39275
+Organic Strawberries + Organic Whole String Cheese,2,13513,0.0042,21137|22035
+Organic Raspberries + Organic Blueberries,2,13462,0.00419,27966|39275
+Organic Large Extra Fancy Fuji Apple + Organic Hass Avocado,2,13353,0.00415,19057|47209
+Organic Grape Tomatoes + Organic Hass Avocado,2,13346,0.00415,40706|47209
+Organic Baby Spinach + Organic Small Bunch Celery,2,13302,0.00414,21903|44359
+Organic Strawberries + Organic Gala Apples,2,13298,0.00414,21137|37646
+Lime Sparkling Water + Sparkling Water Grapefruit,2,13284,0.00413,35221|44632
+Organic Baby Arugula + Organic Baby Spinach,2,13168,0.0041,21616|21903
+Organic Strawberries + Organic Baby Carrots,2,13156,0.00409,21137|42265
+Organic Red Onion + Bag of Organic Bananas,2,13148,0.00409,8518|13176
+Banana + Organic Half & Half,2,13146,0.00409,24852|49235
+Organic Whole Milk + Organic Avocado,2,13071,0.00407,27845|47766
+Organic Tomato Cluster + Organic Hass Avocado,2,13061,0.00406,41950|47209
+Organic Large Extra Fancy Fuji Apple + Banana,2,13054,0.00406,19057|24852
+Organic Red Bell Pepper + Bag of Organic Bananas,2,12977,0.00404,10749|13176
+Organic Baby Spinach + Fresh Cauliflower,2,12854,0.004,21903|27104
+Bag of Organic Bananas + Original Hummus,2,12792,0.00398,13176|30489
+Organic Yellow Onion + Limes,2,12756,0.00397,22935|26209
+Strawberries + Organic Avocado,2,12746,0.00396,16797|47766
+Bag of Organic Bananas + Organic Garnet Sweet Potato (Yam),2,12701,0.00395,13176|48679
+Organic Baby Spinach + Organic Baby Carrots,2,12679,0.00394,21903|42265
+Banana + Organic Cucumber,2,12540,0.0039,24852|30391
+Bag of Organic Bananas + Carrots,2,12535,0.0039,13176|17794
+Limes + Bunched Cilantro,2,12491,0.00389,26209|28842
+Organic Strawberries + Organic Kiwi,2,12486,0.00388,21137|39928
+Carrots + Organic Baby Spinach,2,12447,0.00387,17794|21903
+Organic Strawberries + Organic Blackberries,2,12444,0.00387,21137|26604
+"Banana + Clementines, Bag",2,12406,0.00386,24852|28199
+Organic Blueberries + Organic Hass Avocado,2,12271,0.00382,39275|47209
+Organic Yellow Onion + Organic Zucchini,2,12230,0.0038,22935|45007
+Organic Grape Tomatoes + Organic Avocado,2,12221,0.0038,40706|47766
+Bag of Organic Bananas + Organic Baby Spinach + Organic Hass Avocado,3,12196,0.00379,13176|21903|47209
+Organic Strawberries + Original Hummus,2,12124,0.00377,21137|30489
+Strawberries + Raspberries,2,12106,0.00377,16797|43352
+Organic Strawberries + Cucumber Kirby,2,12045,0.00375,21137|49683
+Apple Honeycrisp Organic + Organic Baby Spinach,2,12027,0.00374,8277|21903
+Organic Red Onion + Organic Baby Spinach,2,12005,0.00373,8518|21903
+Granny Smith Apples + Banana,2,11992,0.00373,9387|24852
+Organic Cilantro + Organic Hass Avocado,2,11988,0.00373,31717|47209
+Organic Red Bell Pepper + Organic Strawberries,2,11913,0.00371,10749|21137
+Banana + Organic Granny Smith Apple,2,11903,0.0037,24852|39877
+Organic Baby Spinach + Organic Cilantro,2,11826,0.00368,21903|31717
+Bag of Organic Bananas + Michigan Organic Kale,2,11812,0.00367,13176|28985
+Organic Small Bunch Celery + Organic Hass Avocado,2,11757,0.00366,44359|47209
+Organic Gala Apples + Organic Hass Avocado,2,11745,0.00365,37646|47209
+Organic Strawberries + Organic Tomato Cluster,2,11680,0.00363,21137|41950
+Organic Baby Spinach + Organic Garnet Sweet Potato (Yam),2,11654,0.00363,21903|48679
+Bag of Organic Bananas + Organic Baby Arugula,2,11645,0.00362,13176|21616
+Bag of Organic Bananas + Organic Fuji Apple,2,11600,0.00361,13176|28204
+Bag of Organic Bananas + Organic Strawberries + Organic Raspberries,3,11584,0.0036,13176|21137|27966
+Organic Lemon + Limes,2,11578,0.0036,5876|26209
+Organic Garlic + Organic Italian Parsley Bunch,2,11539,0.00359,24964|34126
+Organic Strawberries + Honeycrisp Apple,2,11465,0.00357,21137|45066
+Organic Baby Spinach + Asparagus,2,11440,0.00356,21903|46979
+Organic Red Onion + Banana,2,11418,0.00355,8518|24852
+Bag of Organic Bananas + Organic Raspberries + Organic Hass Avocado,3,11409,0.00355,13176|27966|47209
+Jalapeno Peppers + Limes,2,11393,0.00354,20114|26209
+Strawberries + Large Lemon,2,11393,0.00354,16797|47626
+Organic Zucchini + Organic Avocado,2,11348,0.00353,45007|47766
+Banana + Bunched Cilantro,2,11326,0.00352,24852|28842
+Organic Zucchini + Large Lemon,2,11303,0.00352,45007|47626
+Banana + Organic Tomato Cluster,2,11280,0.00351,24852|41950
+Organic Red Bell Pepper + Organic Hass Avocado,2,11212,0.00349,10749|47209
+Hass Avocados + Bag of Organic Bananas,2,11178,0.00348,12341|13176
+Bag of Organic Bananas + Honeycrisp Apple,2,11137,0.00346,13176|45066
+Organic Large Extra Fancy Fuji Apple + Organic Baby Spinach,2,11120,0.00346,19057|21903
+Banana + Organic Garnet Sweet Potato (Yam),2,11072,0.00344,24852|48679
+Organic Yellow Onion + Organic Small Bunch Celery,2,11064,0.00344,22935|44359
+Organic Red Onion + Organic Hass Avocado,2,11053,0.00344,8518|47209
+Bag of Organic Bananas + Organic Peeled Whole Baby Carrots,2,11050,0.00344,13176|43961
+Banana + Organic Cilantro,2,11046,0.00344,24852|31717
+Honeycrisp Apple + Organic Avocado,2,11046,0.00344,45066|47766
+Organic Yellow Onion + Large Lemon,2,11045,0.00344,22935|47626
+Banana + Roma Tomato,2,10994,0.00342,24852|29487
+Organic Strawberries + Fresh Cauliflower,2,10976,0.00341,21137|27104
+Organic Yellow Onion + Organic Avocado,2,10970,0.00341,22935|47766
+Organic Baby Spinach + Original Hummus,2,10967,0.00341,21903|30489
+Bag of Organic Bananas + Organic Strawberries + Organic Baby Spinach,3,10967,0.00341,13176|21137|21903
+Organic Baby Arugula + Organic Hass Avocado,2,10941,0.0034,21616|47209
+100% Whole Wheat Bread + Bag of Organic Bananas,2,10891,0.00339,5077|13176
+Banana + Grape White/Green Seedless,2,10883,0.00339,24852|46906
+Organic Lemon + Banana,2,10871,0.00338,5876|24852
+Banana + Red Onion,2,10866,0.00338,24852|44142
+Bag of Organic Bananas + Organic Italian Parsley Bunch,2,10842,0.00337,13176|34126
+Organic Red Onion + Limes,2,10814,0.00336,8518|26209
+Organic Garlic + Organic Ginger Root,2,10792,0.00336,24964|46667
+Organic Baby Spinach + Banana + Organic Avocado,3,10770,0.00335,21903|24852|47766
+Yellow Onions + Large Lemon,2,10757,0.00335,4605|47626
+Limes + Cucumber Kirby,2,10748,0.00334,26209|49683
+Organic Baby Spinach + Organic Tomato Cluster,2,10745,0.00334,21903|41950
+Organic Strawberries + Organic Small Bunch Celery,2,10741,0.00334,21137|44359
+Organic D'Anjou Pears + Banana,2,10721,0.00333,22825|24852
+Bag of Organic Bananas + Organic Ginger Root,2,10720,0.00333,13176|46667
+Bag of Organic Bananas + Organic Bartlett Pear,2,10714,0.00333,13176|43122
+Organic Baby Spinach + Organic Gala Apples,2,10684,0.00332,21903|37646
+Organic Baby Spinach + Organic Ginger Root,2,10652,0.00331,21903|46667
+Fresh Cauliflower + Organic Hass Avocado,2,10639,0.00331,27104|47209
+Organic Garlic + Organic Zucchini,2,10634,0.00331,24964|45007
+Banana + Organic Unsweetened Almond Milk,2,10631,0.00331,24852|35951
+Organic Baby Spinach + Organic Unsweetened Almond Milk,2,10628,0.00331,21903|35951
+Organic Strawberries + Organic Baby Arugula,2,10612,0.0033,21137|21616
+Banana + Organic Small Bunch Celery,2,10609,0.0033,24852|44359
+Bag of Organic Bananas + Asparagus,2,10603,0.0033,13176|46979
+Green Bell Pepper + Banana,2,10602,0.0033,21938|24852
+Organic Lemon + Organic Garlic,2,10602,0.0033,5876|24964
+Organic Lemon + Organic Yellow Onion,2,10590,0.00329,5876|22935
+Banana + Organic Reduced Fat Milk,2,10574,0.00329,24852|38689
+Banana + Organic Kiwi,2,10564,0.00329,24852|39928
+Organic Blackberries + Organic Raspberries,2,10555,0.00328,26604|27966
+Bag of Organic Bananas + Organic Blackberries,2,10553,0.00328,13176|26604
+Organic Baby Spinach + Organic Italian Parsley Bunch,2,10532,0.00328,21903|34126
+Apple Honeycrisp Organic + Organic Raspberries,2,10530,0.00328,8277|27966
+Bag of Organic Bananas + Unsweetened Almondmilk,2,10515,0.00327,13176|24838
+Organic Strawberries + Organic D'Anjou Pears,2,10450,0.00325,21137|22825
+Organic Red Bell Pepper + Banana,2,10437,0.00325,10749|24852
+Michigan Organic Kale + Organic Hass Avocado,2,10354,0.00322,28985|47209
+Organic Whole Milk + Organic Raspberries,2,10353,0.00322,27845|27966
+Original Hummus + Organic Hass Avocado,2,10294,0.0032,30489|47209
+Organic Hass Avocado + Organic Garnet Sweet Potato (Yam),2,10292,0.0032,47209|48679
+Limes + Organic Zucchini,2,10182,0.00317,26209|45007
+Organic Baby Spinach + Honeycrisp Apple,2,10170,0.00316,21903|45066
+Carrots + Organic Yellow Onion,2,10163,0.00316,17794|22935
+Bag of Organic Bananas + Green Bell Pepper,2,10153,0.00316,13176|21938
+Organic Whole String Cheese + Organic Hass Avocado,2,10139,0.00315,22035|47209
+Orange Bell Pepper + Banana,2,10137,0.00315,15290|24852
+Organic Lemon + Organic Raspberries,2,10129,0.00315,5876|27966
+Yellow Onions + Organic Baby Spinach,2,10123,0.00315,4605|21903
+Bag of Organic Bananas + Half & Half,2,10104,0.00314,13176|27086
+Organic Strawberries + Michigan Organic Kale,2,10097,0.00314,21137|28985
+Seedless Red Grapes + Strawberries,2,10045,0.00312,4920|16797
+Bag of Organic Bananas + Sparkling Water Grapefruit,2,9997,0.00311,13176|44632
+Organic Baby Carrots + Organic Hass Avocado,2,9989,0.00311,42265|47209
+Organic Strawberries + Asparagus,2,9971,0.0031,21137|46979
+Organic Red Onion + Organic Garlic,2,9970,0.0031,8518|24964
+Organic Reduced Fat 2% Milk + Bag of Organic Bananas,2,9949,0.00309,5785|13176
+Organic Baby Arugula + Organic Avocado,2,9915,0.00308,21616|47766
+Organic Red Bell Pepper + Organic Baby Spinach,2,9875,0.00307,10749|21903
+Carrots + Organic Strawberries,2,9836,0.00306,17794|21137
+Banana + Raspberries,2,9795,0.00305,24852|43352
+Banana + Lime Sparkling Water,2,9778,0.00304,24852|35221
+Organic Garlic + Organic Cilantro,2,9759,0.00304,24964|31717
+Michigan Organic Kale + Organic Avocado,2,9744,0.00303,28985|47766
+Bag of Organic Bananas + Spring Water,2,9732,0.00303,13176|19660
+Organic Strawberries + Organic Peeled Whole Baby Carrots,2,9714,0.00302,21137|43961
+Bag of Organic Bananas + Cucumber Kirby,2,9713,0.00302,13176|49683
+Strawberries + Organic Blueberries,2,9709,0.00302,16797|39275
+Organic Whole Milk + Large Lemon,2,9701,0.00302,27845|47626
+Organic Cilantro + Organic Avocado,2,9663,0.00301,31717|47766
+Banana + Unsweetened Original Almond Breeze Almond Milk,2,9635,0.003,24852|47144
+Organic Strawberries + Organic Fuji Apple,2,9632,0.003,21137|28204
+Organic Strawberries + Organic Granny Smith Apple,2,9629,0.003,21137|39877
+Organic Broccoli + Bag of Organic Bananas,2,9604,0.00299,9839|13176
+Carrots + Organic Hass Avocado,2,9582,0.00298,17794|47209
+Yellow Onions + Limes,2,9573,0.00298,4605|26209
+Yellow Onions + Organic Avocado,2,9523,0.00296,4605|47766
+Honeycrisp Apple + Large Lemon,2,9485,0.00295,45066|47626
+Organic Baby Spinach + Organic Granny Smith Apple,2,9482,0.00295,21903|39877
+Organic Kiwi + Organic Hass Avocado,2,9456,0.00294,39928|47209
+Organic Strawberries + Organic Baby Spinach + Banana,3,9452,0.00294,21137|21903|24852
+Limes + Organic Raspberries,2,9407,0.00293,26209|27966
+Unsweetened Almondmilk + Banana,2,9402,0.00292,24838|24852
+Organic Raspberries + Organic Zucchini,2,9396,0.00292,27966|45007
+Organic Strawberries + Organic Bartlett Pear,2,9388,0.00292,21137|43122
+2% Reduced Fat Milk + Banana,2,9376,0.00292,23909|24852
+Organic Fuji Apple + Organic Avocado,2,9372,0.00292,28204|47766
+Seedless Red Grapes + Organic Baby Spinach,2,9364,0.00291,4920|21903
+Carrots + Organic Garlic,2,9356,0.00291,17794|24964
+Organic Baby Spinach + Organic Fuji Apple,2,9350,0.00291,21903|28204
+Bag of Organic Bananas + Organic Lacinato (Dinosaur) Kale,2,9335,0.0029,13176|27521
+Total 2% Lowfat Greek Strained Yogurt With Blueberry + Total 2% with Strawberry Lowfat Greek Strained Yogurt,2,9331,0.0029,4957|33754
+Bag of Organic Bananas + Organic Carrot Bunch,2,9326,0.0029,13176|16759
+Organic Baby Spinach + Green Bell Pepper,2,9300,0.00289,21903|21938
+Organic D'Anjou Pears + Organic Hass Avocado,2,9290,0.00289,22825|47209
+Organic Red Onion + Organic Strawberries,2,9253,0.00288,8518|21137
+Banana + Grated Parmesan,2,9236,0.00287,24852|33731
+Organic Granny Smith Apple + Organic Hass Avocado,2,9228,0.00287,39877|47209
+Organic Yellow Onion + Organic Italian Parsley Bunch,2,9225,0.00287,22935|34126
+Sparkling Lemon Water + Sparkling Water Grapefruit,2,9224,0.00287,21709|44632
+Organic Blueberries + Organic Avocado,2,9218,0.00287,39275|47766
+Organic Raspberries + Organic Avocado,2,9210,0.00286,27966|47766
+Banana + Organic Italian Parsley Bunch,2,9198,0.00286,24852|34126
+Large Alfresco Eggs + Bag of Organic Bananas,2,9174,0.00285,11520|13176
+Organic Strawberries + Organic Cilantro,2,9169,0.00285,21137|31717
+Organic Hass Avocado + Cucumber Kirby,2,9143,0.00284,47209|49683
+Organic Strawberries + Organic Half & Half,2,9133,0.00284,21137|49235
+Organic Garlic + Organic Small Bunch Celery,2,9133,0.00284,24964|44359
+Banana + Extra Virgin Olive Oil,2,9131,0.00284,24852|31506
+Organic Reduced Fat 2% Milk + Banana,2,9071,0.00282,5785|24852
+Organic Grape Tomatoes + Large Lemon,2,9053,0.00282,40706|47626
+Asparagus + Organic Avocado,2,9052,0.00282,46979|47766
+Jalapeno Peppers + Banana,2,9035,0.00281,20114|24852
+Organic Baby Arugula + Large Lemon,2,9033,0.00281,21616|47626
+Blueberries + Strawberries,2,9002,0.0028,9076|16797
+Organic Unsweetened Almond Milk + Organic Hass Avocado,2,9001,0.0028,35951|47209
+Bag of Organic Bananas + Raspberries,2,8963,0.00279,13176|43352
+Banana + Uncured Genoa Salami,2,8962,0.00279,24852|27344
+Organic Italian Parsley Bunch + Organic Hass Avocado,2,8947,0.00278,34126|47209
+Strawberries + Cucumber Kirby,2,8894,0.00277,16797|49683
+Asparagus + Large Lemon,2,8868,0.00276,46979|47626
+Michigan Organic Kale + Large Lemon,2,8839,0.00275,28985|47626
+100% Raw Coconut Water + Bag of Organic Bananas,2,8820,0.00274,3957|13176
+Banana + Total 2% with Strawberry Lowfat Greek Strained Yogurt,2,8813,0.00274,24852|33754
+Banana + Gala Apples,2,8771,0.00273,24852|39408
+Organic Whole String Cheese + Organic Whole Milk,2,8769,0.00273,22035|27845
+Banana + No Salt Added Black Beans,2,8757,0.00272,24852|28849
+Organic Baby Spinach + Organic Whole String Cheese,2,8753,0.00272,21903|22035
+Organic Baby Spinach + Organic Peeled Whole Baby Carrots,2,8729,0.00272,21903|43961
+Organic Baby Spinach + Organic Lacinato (Dinosaur) Kale,2,8713,0.00271,21903|27521
+Organic Strawberries + Banana + Organic Avocado,3,8700,0.00271,21137|24852|47766
+Yellow Onions + Organic Garlic,2,8688,0.0027,4605|24964
+Bag of Organic Bananas + Organic Grade A Free Range Large Brown Eggs,2,8679,0.0027,13176|18465
+Whole Milk + Banana,2,8670,0.0027,4210|24852
+Organic Red Onion + Large Lemon,2,8668,0.0027,8518|47626
+Organic Strawberries + Organic Unsweetened Almond Milk,2,8632,0.00269,21137|35951
+Organic Raspberries + Organic Cucumber,2,8617,0.00268,27966|30391
+Bag of Organic Bananas + Organic Black Beans,2,8616,0.00268,13176|27156
+Organic Italian Parsley Bunch + Large Lemon,2,8606,0.00268,34126|47626
+Organic Yellow Onion + Organic Raspberries,2,8602,0.00268,22935|27966
+Vanilla Almond Breeze Almond Milk + Banana,2,8595,0.00267,432|24852
+Organic Cucumber + Organic Small Bunch Celery,2,8581,0.00267,30391|44359
+Fresh Cauliflower + Organic Zucchini,2,8570,0.00267,27104|45007
+Green Beans + Banana,2,8563,0.00266,14992|24852
+Sparkling Lemon Water + Lime Sparkling Water,2,8546,0.00266,21709|35221
+100% Whole Wheat Bread + Organic Strawberries,2,8539,0.00266,5077|21137
+Organic Large Extra Fancy Fuji Apple + Organic Raspberries,2,8501,0.00264,19057|27966
+Organic Red Onion + Organic Cilantro,2,8498,0.00264,8518|31717
+Organic Yellow Onion + Organic Cilantro,2,8490,0.00264,22935|31717
+Asparagus + Organic Hass Avocado,2,8461,0.00263,46979|47209
+Organic Baby Spinach + Boneless Skinless Chicken Breasts,2,8447,0.00263,21903|25890
+Limes + Organic Whole Milk,2,8429,0.00262,26209|27845
+Banana + Large Lemon + Organic Avocado,3,8423,0.00262,24852|47626|47766
+Bag of Organic Bananas + Organic Whole Strawberries,2,8409,0.00262,13176|24489
+Organic Baby Spinach + Red Peppers,2,8395,0.00261,21903|24184
+Organic Garlic + Organic Whole Milk,2,8382,0.00261,24964|27845
+Banana + Garlic,2,8379,0.00261,24852|34358
+Banana + Organic Ginger Root,2,8313,0.00259,24852|46667
+Organic Lemon + Organic Cucumber,2,8307,0.00258,5876|30391
+Organic Strawberries + Half & Half,2,8300,0.00258,21137|27086
+Organic Ginger Root + Organic Hass Avocado,2,8282,0.00258,46667|47209
+Organic Red Onion + Organic Avocado,2,8277,0.00257,8518|47766
+Red Vine Tomato + Organic Avocado,2,8268,0.00257,34969|47766
+Organic Fuji Apple + Large Lemon,2,8248,0.00257,28204|47626
+Organic Strawberries + Organic Italian Parsley Bunch,2,8242,0.00256,21137|34126
+Carrots + Limes,2,8219,0.00256,17794|26209
+Carrots + Organic Small Bunch Celery,2,8217,0.00256,17794|44359
+Shredded Parmesan + Banana,2,8199,0.00255,4799|24852
+Organic Cucumber + Organic Zucchini,2,8189,0.00255,30391|45007
+Bag of Organic Bananas + Frozen Organic Wild Blueberries,2,8186,0.00255,13176|17948
+Banana + Unsalted Butter,2,8184,0.00255,24852|42736
+Organic Navel Orange + Organic Hass Avocado,2,8152,0.00254,8174|47209
+Organic Strawberries + Organic Baby Spinach + Organic Hass Avocado,3,8138,0.00253,21137|21903|47209
+Original Hummus + Organic Avocado,2,8137,0.00253,30489|47766
+Carrots + Organic Zucchini,2,8123,0.00253,17794|45007
+Honeycrisp Apple + Organic Hass Avocado,2,8100,0.00252,45066|47209
+Organic Strawberries + Sparkling Water Grapefruit,2,8083,0.00251,21137|44632
+Organic Raspberries + Organic Grape Tomatoes,2,8081,0.00251,27966|40706
+Organic Baby Carrots + Organic Avocado,2,8078,0.00251,42265|47766
+Organic Grade A Free Range Large Brown Eggs + Banana,2,8070,0.00251,18465|24852
+Organic Garlic + Fresh Cauliflower,2,8069,0.00251,24964|27104
+Organic Yellow Onion + Organic Whole Milk,2,8064,0.00251,22935|27845
+Organic Baby Spinach + Organic Kiwi,2,8059,0.00251,21903|39928
+Organic Baby Spinach + Organic D'Anjou Pears,2,8057,0.00251,21903|22825
+Organic Strawberries + Green Bell Pepper,2,8041,0.0025,21137|21938
+Organic Strawberries + Organic Garnet Sweet Potato (Yam),2,8030,0.0025,21137|48679
+Organic Baby Arugula + Limes,2,8019,0.00249,21616|26209
+Total 2% with Strawberry Lowfat Greek Strained Yogurt + Total 2% Lowfat Greek Strained Yogurt with Peach,2,8014,0.00249,33754|33787
+Strawberries + Limes,2,7994,0.00249,16797|26209
+Broccoli Crown + Organic Avocado,2,7991,0.00249,8424|47766
+Seedless Red Grapes + Organic Hass Avocado,2,7978,0.00248,4920|47209
+Organic Lemon + Bag of Organic Bananas + Organic Hass Avocado,3,7966,0.00248,5876|13176|47209
+Green Bell Pepper + Organic Yellow Onion,2,7949,0.00247,21938|22935
+Organic Cilantro + Large Lemon,2,7943,0.00247,31717|47626
+Organic Yellow Onion + Organic Cucumber,2,7929,0.00247,22935|30391
+Organic Broccoli + Organic Strawberries,2,7929,0.00247,9839|21137
+Organic Yellow Onion + Fresh Cauliflower,2,7911,0.00246,22935|27104
+Organic Strawberries + Organic Raspberries + Organic Hass Avocado,3,7892,0.00245,21137|27966|47209
+Bag of Organic Bananas + Grated Parmesan,2,7885,0.00245,13176|33731
+Limes + Organic Grape Tomatoes,2,7869,0.00245,26209|40706
+Red Raspberries + Banana,2,7865,0.00245,11777|24852
+Organic Grape Tomatoes + Organic Zucchini,2,7852,0.00244,40706|45007
+Organic Sticks Low Moisture Part Skim Mozzarella String Cheese + Bag of Organic Bananas,2,7849,0.00244,7781|13176
+Banana + Organic Bartlett Pear,2,7831,0.00244,24852|43122
+Banana + Feta Cheese Crumbles,2,7829,0.00244,24852|40604
+Organic Raspberries + Large Lemon,2,7808,0.00243,27966|47626
+Seedless Red Grapes + Organic Avocado,2,7802,0.00243,4920|47766
+Fresh Cauliflower + Organic Avocado,2,7787,0.00242,27104|47766
+Limes + Organic Ginger Root,2,7775,0.00242,26209|46667
+Boneless Skinless Chicken Breasts + Organic Avocado,2,7768,0.00242,25890|47766
+Organic Baby Spinach + Grated Parmesan,2,7762,0.00241,21903|33731
+Bag of Organic Bananas + Organic Russet Potato,2,7759,0.00241,13176|19678
+Green Bell Pepper + Organic Hass Avocado,2,7755,0.00241,21938|47209
+Banana + Limes + Large Lemon,3,7746,0.00241,24852|26209|47626
+Organic Cucumber + Organic Avocado,2,7723,0.0024,30391|47766
+Organic Reduced Fat 2% Milk + Organic Strawberries,2,7711,0.0024,5785|21137
+Banana + Whipped Cream Cheese,2,7711,0.0024,24852|42828
+Organic Cucumber + Organic Grape Tomatoes,2,7687,0.00239,30391|40706
+Strawberries + Organic Blackberries,2,7666,0.00238,16797|26604
+Organic Red Onion + Organic Yellow Onion,2,7642,0.00238,8518|22935
+Russet Potato + Banana,2,7637,0.00238,8193|24852
+Strawberries + Organic Hass Avocado,2,7616,0.00237,16797|47209
+Apple Honeycrisp Organic + Organic Yellow Onion,2,7616,0.00237,8277|22935
+Bag of Organic Bananas + Uncured Genoa Salami,2,7609,0.00237,13176|27344
+Organic Sticks Low Moisture Part Skim Mozzarella String Cheese + Banana,2,7608,0.00237,7781|24852
+Strawberries + Organic Whole Milk,2,7604,0.00237,16797|27845
+Organic Lacinato (Dinosaur) Kale + Organic Hass Avocado,2,7597,0.00236,27521|47209
+Organic Baby Spinach + Red Vine Tomato,2,7571,0.00235,21903|34969
+Banana + Organic Lacinato (Dinosaur) Kale,2,7560,0.00235,24852|27521
+Organic Broccoli + Organic Baby Spinach,2,7549,0.00235,9839|21903
+Organic Red Bell Pepper + Organic Yellow Onion,2,7543,0.00235,10749|22935
+Strawberries + Honeycrisp Apple,2,7536,0.00234,16797|45066
+Bunched Cilantro + Organic Avocado,2,7503,0.00233,28842|47766
+Organic Strawberries + Grape White/Green Seedless,2,7502,0.00233,21137|46906
+Strawberries + Organic Fuji Apple,2,7485,0.00233,16797|28204
+Organic Strawberries + Grated Parmesan,2,7485,0.00233,21137|33731
+Clementines + Bag of Organic Bananas,2,7477,0.00233,6184|13176
+Limes + Organic Italian Parsley Bunch,2,7473,0.00232,26209|34126
+Organic Red Onion + Organic Zucchini,2,7471,0.00232,8518|45007
+Bag of Organic Bananas + Sparkling Natural Mineral Water,2,7467,0.00232,13176|33198
+Organic Baby Spinach + Sparkling Water Grapefruit,2,7464,0.00232,21903|44632
+Total 0% Greek Yogurt + Banana,2,7457,0.00232,20842|24852
+Organic Cilantro + Organic Italian Parsley Bunch,2,7455,0.00232,31717|34126
+Carrots + Organic Avocado,2,7455,0.00232,17794|47766
+Organic Baby Spinach + Organic Blackberries,2,7445,0.00232,21903|26604
+Organic Raspberries + Organic Gala Apples,2,7427,0.00231,27966|37646
+Bag of Organic Bananas + Organic Large Brown Grade AA Cage Free Eggs,2,7417,0.00231,13176|30233
+Organic Garlic + Organic Raspberries,2,7402,0.0023,24964|27966
+Organic Garlic + Michigan Organic Kale,2,7389,0.0023,24964|28985
+Apple Honeycrisp Organic + Organic Avocado,2,7383,0.0023,8277|47766
+Organic Italian Parsley Bunch + Organic Small Bunch Celery,2,7380,0.0023,34126|44359
+Organic Whole Milk + Organic Zucchini,2,7369,0.00229,27845|45007
+Organic Grade A Free Range Large Brown Eggs + Organic Hass Avocado,2,7355,0.00229,18465|47209
+Bag of Organic Bananas + Grape White/Green Seedless,2,7339,0.00228,13176|46906
+Organic Garlic + Organic Cucumber,2,7339,0.00228,24964|30391
+Organic Baby Spinach + Feta Cheese Crumbles,2,7334,0.00228,21903|40604
+Organic Raspberries + Organic Kiwi,2,7311,0.00227,27966|39928
+Seedless Red Grapes + Large Lemon,2,7308,0.00227,4920|47626
+Banana + Organic Extra Firm Tofu,2,7304,0.00227,24852|42585
+Organic Grade A Free Range Large Brown Eggs + Organic Strawberries,2,7280,0.00226,18465|21137
+Limes + Michigan Organic Kale,2,7279,0.00226,26209|28985
+Strawberries + Organic Raspberries,2,7278,0.00226,16797|27966
+Organic Lemon + Organic Zucchini,2,7277,0.00226,5876|45007
+Bag of Organic Bananas + Organic Roasted Turkey Breast,2,7272,0.00226,13176|22963
+Banana + Limes + Organic Avocado,3,7269,0.00226,24852|26209|47766
+Bag of Organic Bananas + Organic Broccoli Florets,2,7262,0.00226,13176|20995
+Sparkling Water Grapefruit + Organic Hass Avocado,2,7261,0.00226,44632|47209
+Limes + Organic Cucumber,2,7251,0.00226,26209|30391
+Small Hass Avocado + Bag of Organic Bananas,2,7249,0.00225,5450|13176
+Broccoli Crown + Organic Baby Spinach,2,7249,0.00225,8424|21903
+Organic Baby Spinach + Banana + Large Lemon,3,7241,0.00225,21903|24852|47626
+Organic Fuji Apple + Organic Hass Avocado,2,7235,0.00225,28204|47209
+Organic Yellow Onion + Organic Garnet Sweet Potato (Yam),2,7233,0.00225,22935|48679
+Organic Strawberries + Organic Yellow Peaches,2,7230,0.00225,21137|38159
+Icelandic Style Skyr Blueberry Non-fat Yogurt + Non Fat Raspberry Yogurt,2,7224,0.00225,28465|36865
+Organic Strawberries + Uncured Genoa Salami,2,7223,0.00225,21137|27344
+Bag of Organic Bananas + Red Peppers,2,7221,0.00225,13176|24184
+Carrots + Large Lemon,2,7211,0.00224,17794|47626
+Unsweetened Almondmilk + Organic Hass Avocado,2,7196,0.00224,24838|47209
+Organic Gala Apples + Organic Avocado,2,7182,0.00223,37646|47766
+Organic Bartlett Pear + Organic Hass Avocado,2,7180,0.00223,43122|47209
+Organic Strawberries + Raspberries,2,7178,0.00223,21137|43352
+Banana + Total 0% Nonfat Greek Yogurt,2,7163,0.00223,24852|46676
+Organic Strawberries + Organic Ginger Root,2,7163,0.00223,21137|46667
+Organic Garlic + Organic Grape Tomatoes,2,7156,0.00223,24964|40706
+Banana + Honey Nut Cheerios,2,7154,0.00223,24852|41844
+Yellow Bell Pepper + Orange Bell Pepper,2,7124,0.00222,2295|15290
+Organic Fuji Apple + Cucumber Kirby,2,7123,0.00222,28204|49683
+Organic Avocado + Organic Garnet Sweet Potato (Yam),2,7109,0.00221,47766|48679
+Organic Strawberries + Organic Reduced Fat Milk,2,7100,0.00221,21137|38689
+Organic Navel Orange + Organic Strawberries,2,7098,0.00221,8174|21137
+Organic Grape Tomatoes + Cucumber Kirby,2,7087,0.0022,40706|49683
+Bag of Organic Bananas + Organic Yellow Onion + Organic Hass Avocado,3,7078,0.0022,13176|22935|47209
+Bag of Organic Bananas + Organic Baby Broccoli,2,7076,0.0022,13176|34243
+Organic Small Bunch Celery + Organic Zucchini,2,7072,0.0022,44359|45007
+Apple Honeycrisp Organic + Large Lemon,2,7070,0.0022,8277|47626
+Organic Raspberries + Original Hummus,2,7047,0.00219,27966|30489
+Organic Cucumber + Large Lemon,2,7044,0.00219,30391|47626
+Organic Baby Spinach + Organic Whole Strawberries,2,7036,0.00219,21903|24489
+Organic Yellow Onion + Organic Tomato Cluster,2,7034,0.00219,22935|41950
+Organic Broccoli + Organic Hass Avocado,2,7032,0.00219,9839|47209
+Organic Baby Spinach + Organic Black Beans,2,7020,0.00218,21903|27156
+Organic Baby Spinach + Unsweetened Almondmilk,2,7019,0.00218,21903|24838
+Banana + Organic Black Beans,2,7006,0.00218,24852|27156
+Limes + Honeycrisp Apple,2,6993,0.00218,26209|45066
+Organic Blueberries + Raspberries,2,6987,0.00217,39275|43352
+Red Vine Tomato + Large Lemon,2,6985,0.00217,34969|47626
+Original Hummus + Organic Baby Carrots,2,6965,0.00217,30489|42265
+Fresh Cauliflower + Large Lemon,2,6964,0.00217,27104|47626
+Bag of Organic Bananas + Extra Virgin Olive Oil,2,6954,0.00216,13176|31506
+Bag of Organic Bananas + Red Vine Tomato,2,6949,0.00216,13176|34969
+Organic Hass Avocado + Organic Half & Half,2,6944,0.00216,47209|49235
+Sharp Cheddar Cheese + Banana,2,6919,0.00215,16185|24852
+Fat Free Milk + Banana,2,6908,0.00215,19348|24852
+Organic Sticks Low Moisture Part Skim Mozzarella String Cheese + Organic Strawberries,2,6906,0.00215,7781|21137
+Organic Strawberries + Banana + Organic Hass Avocado,3,6881,0.00214,21137|24852|47209
+Limes + Fresh Cauliflower,2,6876,0.00214,26209|27104
+Yellow Onions + Organic Strawberries,2,6870,0.00214,4605|21137
+Bag of Organic Bananas + Organic Roma Tomato,2,6868,0.00214,13176|26369
+Organic D'Anjou Pears + Organic Raspberries,2,6847,0.00213,22825|27966
+Organic Peeled Whole Baby Carrots + Organic Hass Avocado,2,6845,0.00213,43961|47209
+Organic Baby Arugula + Organic Garlic,2,6841,0.00213,21616|24964
+Limes + Asparagus,2,6841,0.00213,26209|46979
+Organic Whole Milk + Organic Blueberries,2,6840,0.00213,27845|39275
+Organic Red Bell Pepper + Green Bell Pepper,2,6828,0.00212,10749|21938
+Apple Honeycrisp Organic + Organic Whole Milk,2,6827,0.00212,8277|27845
+Yellow Onions + Bag of Organic Bananas,2,6804,0.00212,4605|13176
+Broccoli Crown + Large Lemon,2,6801,0.00212,8424|47626
+Organic Zucchini + Organic Garnet Sweet Potato (Yam),2,6800,0.00212,45007|48679
+Organic Zucchini + Asparagus,2,6790,0.00211,45007|46979
+Limes + Organic Small Bunch Celery,2,6786,0.00211,26209|44359
+Organic Yellow Onion + Organic Ginger Root,2,6784,0.00211,22935|46667
+Total 2% All Natural Greek Strained Yogurt with Honey + Banana,2,6780,0.00211,18523|24852
+Organic Milk + Bag of Organic Bananas,2,6774,0.00211,1463|13176
+Organic Whole String Cheese + Organic Raspberries,2,6770,0.00211,22035|27966
+Frozen Organic Wild Blueberries + Organic Whole Strawberries,2,6763,0.0021,17948|24489
+Green Bell Pepper + Red Peppers,2,6742,0.0021,21938|24184
+Frozen Organic Wild Blueberries + Organic Baby Spinach,2,6739,0.0021,17948|21903
+Bag of Organic Bananas + Organic Cucumber + Organic Hass Avocado,3,6733,0.00209,13176|30391|47209
+Peach Pear Flavored Sparkling Water + Sparkling Water Grapefruit,2,6727,0.00209,26620|44632
+Organic Yellow Onion + Organic Grape Tomatoes,2,6717,0.00209,22935|40706
+Sparkling Lemon Water + Banana,2,6713,0.00209,21709|24852
+Organic Baby Carrots + Large Lemon,2,6713,0.00209,42265|47626
+Organic Whole Milk + Organic Half & Half,2,6710,0.00209,27845|49235
+Red Vine Tomato + Cucumber Kirby,2,6708,0.00209,34969|49683
+Organic Strawberries + Banana + Organic Whole Milk,3,6688,0.00208,21137|24852|27845
+Bag of Organic Bananas + Organic Bosc Pear,2,6684,0.00208,13176|46969
+Yellow Bell Pepper + Banana,2,6678,0.00208,2295|24852
+Organic Blueberries + Large Lemon,2,6671,0.00208,39275|47626
+Vanilla Skyr Nonfat Yogurt + Icelandic Style Skyr Blueberry Non-fat Yogurt,2,6653,0.00207,24799|28465
+Organic Peeled Whole Baby Carrots + Organic Avocado,2,6652,0.00207,43961|47766
+Apple Honeycrisp Organic + Bag of Organic Bananas + Organic Hass Avocado,3,6650,0.00207,8277|13176|47209
+100% Raw Coconut Water + Organic Hass Avocado,2,6646,0.00207,3957|47209
+Organic Navel Orange + Banana,2,6646,0.00207,8174|24852
+Organic Blackberries + Organic Hass Avocado,2,6644,0.00207,26604|47209
+Banana + Organic Romaine Lettuce,2,6642,0.00207,24852|41220
+Bunched Cilantro + Large Lemon,2,6634,0.00206,28842|47626
+Red Peppers + Limes,2,6627,0.00206,24184|26209
+Organic Baby Spinach + Organic Half & Half,2,6598,0.00205,21903|49235
+Limes + Red Vine Tomato,2,6595,0.00205,26209|34969
+Banana + Organic Avocado + Cucumber Kirby,3,6594,0.00205,24852|47766|49683
+Jalapeno Peppers + Organic Avocado,2,6582,0.00205,20114|47766
+Half & Half + Organic Hass Avocado,2,6571,0.00204,27086|47209
+Banana + Organic Fat Free Milk,2,6567,0.00204,24852|36011
+Organic Baby Spinach + Half & Half,2,6557,0.00204,21903|27086
+Fresh Cauliflower + Organic Raspberries,2,6555,0.00204,27104|27966
+Organic Lemon + Organic Italian Parsley Bunch,2,6554,0.00204,5876|34126
+Apple Honeycrisp Organic + Limes,2,6530,0.00203,8277|26209
+Shredded Parmesan + Organic Baby Spinach,2,6519,0.00203,4799|21903
+Honeycrisp Apple + Cucumber Kirby,2,6518,0.00203,45066|49683
+Organic Whole Strawberries + Banana,2,6516,0.00203,24489|24852
+Organic Red Bell Pepper + Limes,2,6512,0.00203,10749|26209
+Organic Cilantro + Organic Zucchini,2,6509,0.00202,31717|45007
+Organic Lemon + Organic Small Bunch Celery,2,6498,0.00202,5876|44359
+Organic Black Beans + Organic Hass Avocado,2,6498,0.00202,27156|47209
+Organic Small Bunch Celery + Large Lemon,2,6474,0.00201,44359|47626
+Organic Raspberries + Organic Granny Smith Apple,2,6469,0.00201,27966|39877
+Organic Blackberries + Organic Blueberries,2,6465,0.00201,26604|39275
+Large Lemon + Organic Garnet Sweet Potato (Yam),2,6463,0.00201,47626|48679
+Organic Red Bell Pepper + Organic Avocado,2,6448,0.00201,10749|47766
+Bag of Organic Bananas + Organic Baby Spinach + Organic Raspberries,3,6447,0.00201,13176|21903|27966
+Organic Reduced Fat 2% Milk + Organic Hass Avocado,2,6444,0.002,5785|47209
+Red Peppers + Organic Avocado,2,6434,0.002,24184|47766
+Organic Italian Parsley Bunch + Organic Zucchini,2,6432,0.002,34126|45007

@@ -1,0 +1,21 @@
+# Grocery Intelligence - tested with Python 3.11 + Java 17 on Windows/Linux
+# Install with:  pip install -r requirements.txt
+
+# Big Data
+pyspark==3.5.7
+pyarrow==17.0.0
+
+# Data handling (pinned: PySpark 3.5 is not compatible with pandas 3 / numpy 2)
+pandas==2.2.3
+numpy==1.26.4
+
+# Machine Learning (Spark MLlib, included in pyspark) + Explainable AI
+shap==0.46.0
+
+# Charts + web app
+plotly==5.24.1
+matplotlib==3.9.2
+streamlit==1.40.2
+
+# Run "# %%" cells in VS Code
+ipykernel==6.29.5

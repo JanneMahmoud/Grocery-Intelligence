@@ -1,0 +1,13 @@
+step,rows_removed
+orders: invalid order_dow,0
+orders: invalid order_hour_of_day,0
+orders: missing order_id or user_id,0
+products: missing product_id,0
+order_products_prior: missing order_id or product_id,0
+order_products_prior: invalid reordered flag,0
+order_products_prior: orphan order_id/product_id,0
+order_products_prior: same product twice in one order,0
+order_products_train: missing order_id or product_id,0
+order_products_train: invalid reordered flag,0
+order_products_train: orphan order_id/product_id,0
+order_products_train: same product twice in one order,0

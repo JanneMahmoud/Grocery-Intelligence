@@ -1,0 +1,7 @@
+table,rows,columns,file_size_mb
+aisles,134,2,0.0
+departments,21,2,0.0
+products,49688,4,2.1
+orders,3421083,7,103.9
+order_products_prior,32434489,4,550.8
+order_products_train,1384617,4,23.5

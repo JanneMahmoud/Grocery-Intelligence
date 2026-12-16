@@ -1,0 +1,30 @@
+﻿# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Spark and Hadoop temporary files
+*.crc
+_SUCCESS
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Dataset and generated processed data
+data/
+
+# Original backup
+original_files_backup/
+
+# Secrets and environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

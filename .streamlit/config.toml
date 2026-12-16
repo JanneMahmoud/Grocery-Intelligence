@@ -1,0 +1,15 @@
+# Streamlit theme matching the Grocery brand (read automatically when you run
+# "streamlit run app/app.py" from the project folder)
+[theme]
+base = "dark"
+primaryColor = "#A88A52"
+backgroundColor = "#20201E"
+secondaryBackgroundColor = "#2A2925"
+textColor = "#F4EBD5"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

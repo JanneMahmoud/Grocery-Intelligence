@@ -1,0 +1,13 @@
+table,rule,invalid_rows
+orders,"eval_set not in (prior, train, test)",0
+orders,order_number < 1,0
+orders,order_dow outside 0-6,0
+orders,order_hour_of_day outside 0-23,0
+orders,days_since_prior_order outside 0-30,0
+orders,first order but days_since_prior is NOT null,0
+orders,later order but days_since_prior IS null,0
+order_products_prior,add_to_cart_order < 1,0
+order_products_prior,reordered not 0/1,0
+order_products_train,add_to_cart_order < 1,0
+order_products_train,reordered not 0/1,0
+products,empty product_name,0

@@ -1,0 +1,28 @@
+{
+  "kpis": {
+    "total_orders": 3421083,
+    "prior_orders_with_items": 3214874,
+    "prior_items": 32434489,
+    "unique_customers": 206209,
+    "avg_orders_per_customer": 16.59,
+    "avg_basket_size": 10.09,
+    "median_basket_size": 8,
+    "reorder_rate_all": 0.5897,
+    "reorder_rate_orders_2_plus": 0.6301
+  },
+  "findings": [
+    "Produce is the largest department with 29.2% of all purchases; the top two departments together account for 45.9%.",
+    "59.0% of purchased items are reorders (63.0% when customers' first orders are excluded).",
+    "Reorder rates range from 67.0% (dairy eggs) to 32.1% (personal care).",
+    "Items added first to the cart are reorders 67.8% of the time, versus 55.1% at position 10: habitual products are added first.",
+    "The busiest time is Day 0 and 10:00; the average basket has 10.1 items (median 8).",
+    "The most frequent pair is Bag of Organic Bananas + Organic Hass Avocado, in 1.94% of orders.",
+    "Strongest association: Non Fat Raspberry Yogurt \u2192 Icelandic Style Skyr Blueberry Non-fat Yogurt (lift 73.6, confidence 44%)."
+  ],
+  "mba": {
+    "min_support": 0.002,
+    "min_confidence": 0.05,
+    "n_baskets": 3214874,
+    "n_rules": 875
+  }
+}

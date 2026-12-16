@@ -1,0 +1,12 @@
+check,violations
+prior items whose order_id is not in orders,0
+prior items linked to an order that is NOT eval_set='prior',0
+train items whose order_id is not in orders,0
+train items linked to an order that is NOT eval_set='train',0
+prior items whose product_id is not in products,0
+train items whose product_id is not in products,0
+products whose aisle_id is not in aisles,0
+products whose department_id is not in departments,0
+users without exactly one train/test order,0
+users whose train/test order is NOT their latest order,0
+prior items marked reordered=1 in the user's FIRST order,0

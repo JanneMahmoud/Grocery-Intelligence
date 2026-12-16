@@ -1,0 +1,7 @@
+,basket_size,reorder_ratio,order_number,days_since_prior_order,order_hour_of_day,order_dow
+basket_size,1.0,-0.11,0.01,0.1,-0.0,-0.03
+reorder_ratio,-0.11,1.0,0.56,-0.15,-0.04,-0.01
+order_number,0.01,0.56,1.0,-0.39,-0.04,0.02
+days_since_prior_order,0.1,-0.15,-0.39,1.0,-0.01,-0.04
+order_hour_of_day,-0.0,-0.04,-0.04,-0.01,1.0,0.0
+order_dow,-0.03,-0.01,0.02,-0.04,0.0,1.0

@@ -1,0 +1,20 @@
+feature,description,mean_abs_shap
+up_orders_since_last,Orders since the customer last bought it,0.0303
+up_rate_since_first,Purchase rate since first buying it,0.024
+up_times_bought,Times this customer bought the product,0.0222
+up_order_rate,Share of the customer's orders with this product,0.0201
+p_reorder_rate,Product's reorder rate (all customers),0.0089
+u_reorder_ratio,Customer's overall reorder habit,0.0048
+aisle_reorder_rate,Aisle's reorder rate,0.0037
+p_purchases,Product popularity (all customers),0.0031
+p_avg_cart_position,Product's usual cart position,0.003
+u_total_orders,Customer's number of past orders,0.0027
+u_avg_basket_size,Customer's average basket size,0.0025
+p_buyers,Number of customers who buy the product,0.0022
+u_distinct_products,Different products the customer has bought,0.0018
+t_days_since_prior,Days since the previous order,0.0018
+department,Product department,0.0011
+u_avg_days_between,Customer's average days between orders,0.0006
+up_avg_cart_position,Customer's usual cart position for it,0.0005
+t_order_hour,Hour of the next order,0.0004
+t_order_dow,Day of the next order,0.0004

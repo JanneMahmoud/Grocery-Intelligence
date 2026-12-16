@@ -1,0 +1,19 @@
+table,column,type,description
+orders,order_id,int,Unique ID of an order
+orders,user_id,int,Anonymous customer ID
+orders,eval_set,string,prior = order history; train = the customer's latest order WITH products (our ML target); test = latest order with products hidden (not usable)
+orders,order_number,int,Sequence of the order for that customer (1 = first order)
+orders,order_dow,int,Day of week 0-6. Instacart did not publish which number is Sunday
+orders,order_hour_of_day,int,"Hour the order was placed, 0-23"
+orders,days_since_prior_order,double,Days since the customer's previous order. Null for the first order; values are capped at 30 (30 means '30 or more')
+orders,is_first_order,int,ADDED in cleaning: 1 if order_number = 1
+order_products_*,order_id,int,Order the item belongs to
+order_products_*,product_id,int,Product in the order
+order_products_*,add_to_cart_order,int,Position in which the item was added to the cart (1 = first)
+order_products_*,reordered,int,1 if this customer had bought this product in an earlier order
+products,product_id,int,Unique product ID
+products,product_name,string,Product name
+products,aisle_id,int,Aisle of the product (links to aisles)
+products,department_id,int,Department of the product (links to departments)
+aisles,aisle,string,"Aisle name (134 aisles, including 'missing')"
+departments,department,string,"Department name (21 departments, including 'missing')"

@@ -1,0 +1,135 @@
+department,aisle,purchases,reorder_rate,products,share_pct
+produce,fresh fruits,3642188,0.7181,382,11.23
+produce,fresh vegetables,3418021,0.5945,569,10.54
+produce,packaged vegetables fruits,1765313,0.6385,615,5.44
+dairy eggs,yogurt,1452343,0.6865,1026,4.48
+dairy eggs,packaged cheese,979763,0.5852,890,3.02
+dairy eggs,milk,891015,0.7814,243,2.75
+beverages,water seltzer sparkling water,841533,0.7296,344,2.59
+snacks,chips pretzels,722470,0.5888,989,2.23
+dairy eggs,soy lactosefree,638253,0.6926,293,1.97
+bakery,bread,584834,0.6702,557,1.8
+beverages,refrigerated,575881,0.6633,673,1.78
+frozen,frozen produce,522654,0.5415,361,1.61
+frozen,ice cream ice,498425,0.4924,1091,1.54
+snacks,crackers,458838,0.5691,747,1.41
+snacks,energy granola bars,456386,0.598,832,1.41
+dairy eggs,eggs,452134,0.7054,125,1.39
+deli,lunch meat,395130,0.6065,373,1.22
+frozen,frozen meals,390299,0.5567,880,1.2
+babies,baby food formula,382456,0.5903,718,1.18
+produce,fresh herbs,377741,0.5168,86,1.16
+breakfast,cereal,377586,0.5716,454,1.16
+beverages,soft drinks,357537,0.6388,463,1.1
+deli,fresh dips tapenades,355685,0.6079,327,1.1
+canned goods,soup broth bouillon,346464,0.4214,737,1.07
+beverages,juice nectars,333933,0.5921,792,1.03
+pantry,baking ingredients,326692,0.3051,623,1.01
+dairy eggs,cream,318002,0.685,161,0.98
+dairy eggs,other creams cheeses,308007,0.5651,191,0.95
+snacks,nuts seeds dried fruit,306487,0.5192,582,0.94
+meat seafood,hot dogs bacon sausage,305655,0.5562,387,0.94
+snacks,candy chocolate,300567,0.5733,1246,0.93
+canned goods,canned jarred vegetables,297037,0.4211,487,0.92
+pantry,spreads,289400,0.4876,492,0.89
+produce,packaged produce,276028,0.6907,32,0.85
+canned goods,canned meals beans,270314,0.5044,342,0.83
+dry goods pasta,dry pasta,266637,0.4531,457,0.82
+dairy eggs,butter,254317,0.576,150,0.78
+bakery,breakfast bakery,250770,0.6512,226,0.77
+beverages,tea,249341,0.5276,894,0.77
+pantry,oils vinegars,245466,0.3508,375,0.76
+household,paper goods,242996,0.528,322,0.75
+snacks,cookies cakes,234065,0.5487,873,0.72
+frozen,frozen breakfast,232763,0.6262,296,0.72
+pantry,condiments,222049,0.3086,466,0.68
+dry goods pasta,pasta sauce,218387,0.479,399,0.67
+pantry,spices seasonings,212092,0.1524,797,0.65
+beverages,coffee,207075,0.6197,680,0.64
+dry goods pasta,instant foods,200687,0.4895,543,0.62
+frozen,frozen appetizers sides,194582,0.5256,386,0.6
+bakery,tortillas flat bread,193297,0.5512,241,0.6
+snacks,fruit vegetable snacks,175757,0.5924,356,0.54
+international,asian foods,166607,0.3511,605,0.51
+snacks,popcorn jerky,163524,0.592,316,0.5
+frozen,frozen pizza,162218,0.5812,335,0.5
+breakfast,hot cereal pancake mixes,158164,0.4995,303,0.49
+dry goods pasta,grains rice dried goods,144189,0.3983,336,0.44
+meat seafood,poultry counter,129514,0.6129,82,0.4
+deli,tofu meat alternatives,129474,0.6078,159,0.4
+household,cleaning products,118477,0.2885,655,0.37
+meat seafood,packaged poultry,118437,0.5992,99,0.37
+bakery,buns rolls,113015,0.5308,195,0.35
+pantry,pickled goods olives,112639,0.4479,402,0.35
+pantry,preserved dips spreads,108691,0.4691,264,0.34
+pantry,doughs gelatins bake mixes,106089,0.3928,463,0.33
+beverages,energy sports drinks,103615,0.6496,294,0.32
+breakfast,granola,101959,0.5991,184,0.31
+frozen,frozen vegan vegetarian,99369,0.5422,189,0.31
+pantry,salad dressing toppings,99331,0.3414,560,0.31
+deli,prepared meals,99032,0.6198,317,0.31
+household,dish detergents,94927,0.3932,204,0.29
+household,laundry,94354,0.4048,505,0.29
+canned goods,canned fruit applesauce,87197,0.563,243,0.27
+dairy eggs,specialty cheeses,82491,0.4893,271,0.25
+international,latino foods,74947,0.3974,257,0.23
+deli,prepared soups salads,71928,0.5966,146,0.22
+breakfast,breakfast bars pastries,71860,0.5859,173,0.22
+frozen,frozen meat seafood,71742,0.5294,229,0.22
+meat seafood,meat counter,70887,0.533,105,0.22
+missing,missing,69145,0.3958,1255,0.21
+canned goods,canned meat seafood,67046,0.4775,283,0.21
+pantry,honeys syrups nectars,66926,0.3591,229,0.21
+household,food storage,65946,0.255,206,0.2
+personal care,soap,64059,0.3189,525,0.2
+personal care,oral hygiene,63749,0.3214,565,0.2
+pets,cat food care,63421,0.6209,499,0.2
+pantry,marinades meat preparation,62510,0.2806,409,0.19
+alcohol,beers coolers,48657,0.5653,385,0.15
+personal care,vitamins supplements,45059,0.3115,1038,0.14
+household,plates bowls cups flatware,43348,0.4424,199,0.13
+personal care,body lotions soap,40768,0.3294,504,0.13
+frozen,frozen breads doughs,40208,0.54,81,0.12
+dairy eggs,refrigerated pudding desserts,37691,0.5534,98,0.12
+dry goods pasta,fresh pasta,36727,0.5041,123,0.11
+personal care,protein meal replacements,36599,0.5063,325,0.11
+other,other,36291,0.408,548,0.11
+snacks,trail mix snack mix,35590,0.6202,69,0.11
+alcohol,red wines,35181,0.5487,232,0.11
+bakery,bakery desserts,34871,0.4991,297,0.11
+pets,dog food care,34303,0.5651,473,0.11
+meat seafood,packaged meat,33865,0.5432,100,0.1
+household,trash bags liners,32081,0.3357,112,0.1
+personal care,hair care,32013,0.2458,816,0.1
+alcohol,white wines,30558,0.6301,147,0.09
+meat seafood,seafood counter,29642,0.5159,54,0.09
+alcohol,spirits,28102,0.5723,195,0.09
+personal care,digestion,26873,0.4461,338,0.08
+personal care,cold flu allergy,26061,0.2362,427,0.08
+babies,diapers wipes,24605,0.5116,187,0.08
+pantry,baking supplies decor,23692,0.1672,290,0.07
+snacks,mint gum,22664,0.5589,168,0.07
+beverages,cocoa drink mixes,21214,0.4053,223,0.07
+meat seafood,packaged seafood,20931,0.5074,80,0.06
+household,air fresheners candles,19851,0.3091,354,0.06
+personal care,feminine care,19753,0.3208,285,0.06
+frozen,frozen dessert,19319,0.4208,112,0.06
+personal care,muscles joints pain relief,18683,0.3431,172,0.06
+household,more household,17514,0.2496,308,0.05
+bulk,bulk dried fruits vegetables,17368,0.6204,12,0.05
+bulk,bulk grains rice dried goods,17205,0.5333,26,0.05
+international,indian foods,15901,0.4023,108,0.05
+personal care,deodorants,14815,0.2369,317,0.05
+personal care,facial care,12169,0.3169,277,0.04
+international,kosher foods,11798,0.401,169,0.04
+snacks,ice cream toppings,11202,0.2669,85,0.03
+alcohol,specialty wines champagnes,11198,0.4863,95,0.03
+personal care,first aid,10872,0.1948,240,0.03
+personal care,shave needs,10344,0.2622,198,0.03
+personal care,skin care,10164,0.242,245,0.03
+household,kitchen supplies,9172,0.1954,218,0.03
+personal care,eye ear care,8974,0.2173,113,0.03
+babies,baby bath body care,8581,0.2958,132,0.03
+babies,baby accessories,8160,0.551,44,0.03
+personal care,beauty,6168,0.2121,178,0.02
+frozen,frozen juice,4853,0.4509,47,0.01

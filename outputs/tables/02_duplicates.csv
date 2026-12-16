@@ -1,0 +1,7 @@
+table,primary_key,rows,exact_duplicate_rows,duplicate_keys
+aisles,aisle_id,134,0,0
+departments,department_id,21,0,0
+products,product_id,49688,0,0
+orders,order_id,3421083,0,0
+order_products_prior,order_id + product_id,32434489,0,0
+order_products_train,order_id + product_id,1384617,0,0
